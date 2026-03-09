@@ -1,0 +1,51 @@
+Supplier_ID,Avg_Lead_Time,Std_Lead_Time,Total_Orders,Total_Quantity,Cluster,Supplier_Grade
+SUP001,5.0,0.0,18,5328,0,A - Fast & Reliable
+SUP002,5.0,0.0,21,6016,0,A - Fast & Reliable
+SUP003,5.0,0.0,22,5521,0,A - Fast & Reliable
+SUP004,5.0,0.0,25,6927,2,C - Slow & Risky
+SUP005,5.0,0.0,27,7981,2,C - Slow & Risky
+SUP006,5.0,0.0,14,4498,1,B - Average
+SUP007,5.0,0.0,19,5620,0,A - Fast & Reliable
+SUP008,5.0,0.0,33,9350,2,C - Slow & Risky
+SUP009,5.0,0.0,15,3780,1,B - Average
+SUP010,5.0,0.0,20,6451,0,A - Fast & Reliable
+SUP011,5.0,0.0,27,7267,2,C - Slow & Risky
+SUP012,5.0,0.0,20,6159,0,A - Fast & Reliable
+SUP013,5.0,0.0,16,4369,1,B - Average
+SUP014,5.0,0.0,25,7593,2,C - Slow & Risky
+SUP015,5.0,0.0,16,4556,1,B - Average
+SUP016,5.0,0.0,21,6039,0,A - Fast & Reliable
+SUP017,5.0,0.0,19,4690,0,A - Fast & Reliable
+SUP018,5.0,0.0,19,4496,1,B - Average
+SUP019,5.0,0.0,20,5098,0,A - Fast & Reliable
+SUP020,5.0,0.0,18,4279,1,B - Average
+SUP021,5.0,0.0,19,5274,0,A - Fast & Reliable
+SUP022,5.0,0.0,17,4523,1,B - Average
+SUP023,5.0,0.0,19,6019,0,A - Fast & Reliable
+SUP024,5.0,0.0,19,5075,0,A - Fast & Reliable
+SUP025,5.0,0.0,21,6333,0,A - Fast & Reliable
+SUP026,5.0,0.0,20,4965,0,A - Fast & Reliable
+SUP027,5.0,0.0,18,4674,1,B - Average
+SUP028,5.0,0.0,23,6299,0,A - Fast & Reliable
+SUP029,5.0,0.0,23,6140,0,A - Fast & Reliable
+SUP030,5.0,0.0,16,3319,1,B - Average
+SUP031,5.0,0.0,20,5328,0,A - Fast & Reliable
+SUP032,5.0,0.0,21,4668,0,A - Fast & Reliable
+SUP033,5.0,0.0,18,4586,1,B - Average
+SUP034,5.0,0.0,25,7301,2,C - Slow & Risky
+SUP035,5.0,0.0,21,6165,0,A - Fast & Reliable
+SUP036,5.0,0.0,10,3078,1,B - Average
+SUP037,5.0,0.0,16,4101,1,B - Average
+SUP038,5.0,0.0,15,3810,1,B - Average
+SUP039,5.0,0.0,22,6557,0,A - Fast & Reliable
+SUP040,5.0,0.0,24,6311,0,A - Fast & Reliable
+SUP041,5.0,0.0,14,4114,1,B - Average
+SUP042,5.0,0.0,13,3280,1,B - Average
+SUP043,5.0,0.0,18,5966,0,A - Fast & Reliable
+SUP044,5.0,0.0,20,4587,0,A - Fast & Reliable
+SUP045,5.0,0.0,21,6628,0,A - Fast & Reliable
+SUP046,5.0,0.0,19,5668,0,A - Fast & Reliable
+SUP047,5.0,0.0,19,4855,0,A - Fast & Reliable
+SUP048,5.0,0.0,25,6899,2,C - Slow & Risky
+SUP049,5.0,0.0,19,5371,0,A - Fast & Reliable
+SUP050,5.0,0.0,30,8576,2,C - Slow & Risky

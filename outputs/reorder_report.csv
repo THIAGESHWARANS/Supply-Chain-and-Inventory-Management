@@ -1,0 +1,6 @@
+Product_ID,Safety_Stock,Reorder_Point,Current_Reorder_Level,Difference,Action,Next_Month_Forecast
+P001,521,781,132.0,649.0,🔺 Increase Reorder Level,795
+P002,532,801,123.02564102564102,677.974358974359,🔺 Increase Reorder Level,1485
+P003,533,783,128.19607843137254,654.8039215686274,🔺 Increase Reorder Level,946
+P004,519,778,120.44444444444444,657.5555555555555,🔺 Increase Reorder Level,1675
+P005,519,774,117.82352941176471,656.1764705882352,🔺 Increase Reorder Level,1108

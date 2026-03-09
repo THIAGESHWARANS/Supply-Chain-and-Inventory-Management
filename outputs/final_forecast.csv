@@ -1,0 +1,6 @@
+Product_ID,Next_Month_Forecast,MAE,RMSE,Model
+P001,795,450.56,565.36,Moving Average (3M)
+P002,1485,446.84,542.94,Moving Average (3M)
+P003,946,411.49,515.26,Moving Average (3M)
+P004,1675,428.6,543.9,Moving Average (3M)
+P005,1108,455.37,571.56,Moving Average (3M)
